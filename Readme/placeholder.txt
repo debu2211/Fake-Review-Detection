@@ -1,0 +1,61 @@
+# Fake Review Detection using Machine Learning & NLP
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![NLP](https://img.shields.io/badge/NLP-Natural%20Language%20Processing-green)
+![ML](https://img.shields.io/badge/Machine%20Learning-Scikit--Learn-orange)
+
+## 📌 Project Overview
+With the exponential growth of e-commerce, online customer reviews have heavily influenced consumer purchasing decisions and business reputation. This has unfortunately led to an influx of **Computer-Generated (CG)** or fraudulent fake reviews designed to deceive buyers. 
+
+This repository implements an end-to-end Machine Learning and Natural Language Processing (NLP) pipeline to automatically analyze textual data and classify reviews as **Original (OR - human written)** or **Computer-Generated (CG - fake)**.
+
+---
+
+## 🛠️ Features
+- **Comprehensive Text Preprocessing:** Custom pipeline to clean, tokenize, and normalize text.
+- **Advanced Feature Engineering:** Extraction of lexical, syntactic, and structural text properties alongside TF-IDF Vectorization.
+- **Multi-Model Comparison:** Evaluates and benchmarks multiple traditional machine learning models.
+- **Interpretability:** Evaluates model performance via accuracy, precision, recall, and F1-score matrices.
+
+---
+
+## 📊 Dataset Structure
+The system is built to train on datasets containing product/service reviews containing the following core attributes:
+- `review_text`: The raw text content of the review.
+- `label` / `category`: Target class distinguishing **CG** (Computer-Generated) from **OR** (Original).
+- `rating` (Optional): Star or numerical rating given by the user.
+
+---
+
+## 🧠 Project Architecture & Pipeline
+
+1. **Data Preprocessing & Cleaning:**
+   - Case normalization (converting text to lower-case).
+   - Removal of HTML tags, URLs, punctuations, digits, and special emojis.
+   - Stopword removal (using `nltk`).
+   - Stemming / Lemmatization to extract base words.
+
+2. **Vectorization (Text-to-Feature):**
+   - **Bag of Words (CountVectorizer):** Token frequency tracking.
+   - **TF-IDF Transformer:** Penalizes globally overused words to balance term importance.
+
+3. **Machine Learning Classifiers Used:**
+   - Support Vector Classifier (SVC)
+   - Logistic Regression
+   - Random Forest Classifier
+   - Multinomial Naive Bayes
+   - K-Nearest Neighbors (KNN)
+   - Decision Tree Classifier
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+Ensure you have Python 3.8+ installed along with the required libraries.
+
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone [https://github.com/debu2211/Fake-Review-Detection.git](https://github.com/debu2211/Fake-Review-Detection.git)
+   cd Fake-Review-Detection
